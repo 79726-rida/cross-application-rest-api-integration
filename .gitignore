@@ -6,6 +6,8 @@ ApplicationA.Api/obj/
 # Node / Vite
 applicationa-frontend/node_modules/
 applicationa-frontend/dist/
+applicationa-frontend/.env
+applicationa-frontend/.env.*
 
 # OS
 .DS_Store

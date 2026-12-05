@@ -34,8 +34,8 @@ Application A (this repo)                 Application B (partner's)
 ## Links
 
 - **This application, deployed:**
+  - Frontend: https://gentle-grass-006927410.8.azurestaticapps.net
   - Backend API: https://marketplace-a-api.salmontree-30f1f226.polandcentral.azurecontainerapps.io
-  - Frontend: _TODO — Azure Static Web App not yet created, see "Deployment" below_
 - **Partner's application, deployed:** _TODO — pending partner confirmation_
 - **Partner's GitHub repository:** _TODO — pending partner confirmation_
 
@@ -266,17 +266,24 @@ exercised end-to-end (`POST`/`DELETE /api/products` round-tripped through
 the real Supabase-backed database) at
 https://marketplace-a-api.salmontree-30f1f226.polandcentral.azurecontainerapps.io
 
-**Frontend: not yet deployed** — the Static Web App step still needs a
-GitHub repository to link to (see "Still open" below), so it's next
-after that repo exists.
+**Frontend: deployed and verified live** — Azure Static Web App
+`marketplace-a-frontend` (Central US), built and deployed via GitHub
+Actions (`.github/workflows/azure-static-web-apps.yml`) on every push to
+`main`. Verified end-to-end through the real site itself: added a
+product through the live UI at
+https://gentle-grass-006927410.8.azurestaticapps.net, confirmed it
+appeared under "Our products", then deleted it — both round-tripped
+through the real deployed backend and Supabase.
 
 ## Still open (can't be solved by writing more code)
 
 - [ ] Confirm your actual partner for *this* assignment (per the official
       rules this can reuse a previous project, but **each student must
       create a new, separate GitHub repository** for it)
-- [ ] Fill in the partner's student ID and the three TODO links above
-- [ ] Deploy both sides publicly (mandatory, not optional) and wire up
+- [ ] Fill in the partner's student ID and the two remaining TODO links
+      above (their deployed app and their repo)
+- [x] This application deployed publicly (both frontend and backend) —
+      your partner's side still needs to deploy theirs; then wire up
       `PartnerApi:BaseUrl` / `Cors:AllowedOrigins` on both ends
 - [x] Pushed to its own new GitHub repo:
       https://github.com/79726-rida/cross-application-rest-api-integration
