@@ -1,0 +1,103 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: system-ui, sans-serif;
+  text-align: left;
+}
+
+.subtitle {
+  color: #555;
+  max-width: 700px;
+}
+
+.status {
+  background: #eef7ee;
+  border: 1px solid #bfe3bf;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.warning {
+  background: #fff4e5;
+  border: 1px solid #f0c987;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.product-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.product-form input {
+  flex: 1 1 150px;
+  padding: 6px 8px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 24px;
+}
+
+.product-table th,
+.product-table td {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 8px;
+  text-align: left;
+}
+
+.row-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.row-actions button.danger {
+  color: #b00020;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-right: 6px;
+}
+
+.badge.local {
+  background: #dcecff;
+  color: #0a4a9e;
+}
+
+.badge.external {
+  background: #f3e6ff;
+  color: #6a1b9a;
+}
+
+.empty {
+  color: #888;
+  font-style: italic;
+}
+
+.refresh {
+  margin-top: 8px;
+}

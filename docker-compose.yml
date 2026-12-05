@@ -1,0 +1,15 @@
+services:
+  api:
+    build: ./ApplicationA.Api
+    restart: unless-stopped
+    ports:
+      - "5106:8080"
+    environment:
+      # This application's data lives in Supabase (Postgres via its REST
+      # API) rather than a local database - see Services/SupabaseProductRepository.cs.
+      Supabase__Url: "https://vxvbejdvulvnztvryqgk.supabase.co"
+      Supabase__PublishableKey: "sb_publishable_LPMANo0y-zWyFMIELkkMIw_3sPMFE8j"
+      AppName: "Application A"
+      # Point this at your partner's deployed API base URL once it's live.
+      PartnerApi__BaseUrl: ""
+      Cors__AllowedOrigins__0: "http://localhost:5173"

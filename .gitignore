@@ -1,0 +1,11 @@
+# .NET
+ApplicationA.Api/bin/
+ApplicationA.Api/obj/
+*.user
+
+# Node / Vite
+applicationa-frontend/node_modules/
+applicationa-frontend/dist/
+
+# OS
+.DS_Store
