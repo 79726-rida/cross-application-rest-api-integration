@@ -39,6 +39,16 @@ Application A (this repo)                 Application B (partner's)
 - **Partner's application, deployed:** _TODO — pending partner confirmation_
 - **Partner's GitHub repository:** _TODO — pending partner confirmation_
 
+> **Temporary stand-in, not a submission link:** until a real assignment
+> partner is confirmed, a second deployment of this *same* codebase runs
+> as "Application B" (`AppName=Application B`, its own separate Supabase
+> database) so the cross-application integration can be demonstrated
+> live, both directions, rather than only showing the graceful-fallback
+> path. It is **not** a different student's work and must not be
+> submitted as the partner link above:
+> - Frontend: https://gray-meadow-04d1f4910.5.azurestaticapps.net
+> - Backend API: https://marketplace-b-api.salmontree-30f1f226.polandcentral.azurecontainerapps.io
+
 ## Architecture diagram
 
 ```mermaid
@@ -162,7 +172,7 @@ By default it listens on whatever
 port.
 
 Configuration (via `appsettings.json`, environment variables, or user
-secrets):
+secrets — `.env`/`.env.*` files are gitignored, not committed):
 - `Supabase:Url` / `Supabase:PublishableKey` — your Supabase project's API
   URL and publishable (anon) key (Project Settings → API in the Supabase
   dashboard). Not a database password — this never connects to Postgres

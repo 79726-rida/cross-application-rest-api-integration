@@ -198,7 +198,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <h1>Application A — Marketplace</h1>
+      <h1>{import.meta.env.VITE_APP_NAME ?? "Application A"} — Marketplace</h1>
       <p className="subtitle">
         Cross-Application REST API Integration demo. "Our products" live in
         this application's own database. "External supplier products" are
